@@ -2,7 +2,7 @@
 
 An independent Windows companion for the EleksMaker EleksWFD2 desk clock.
 Display live CPU, GPU and RAM utilization, synchronize local date/time without
-device NTP, and upload custom 7x7 animations. No vendor GUI, update service,
+device NTP, and upload custom 7×7 animations. No vendor GUI, update service,
 login, social feeds, cloud discovery, or firmware replacement is required.
 
 ## What works
@@ -13,7 +13,7 @@ login, social feeds, cloud discovery, or firmware replacement is required.
 | AMD GPU usage | Native ADL tested on RX 9070 XT; Windows GPU Engine fallback |
 | Automatic Windows service | Verified with the least-privilege LocalService account |
 | Offline time set / periodic sync | Physically verified, optional |
-| Custom 7x7 matrix animations | Upload and original-animation backup verified |
+| Custom 7×7 matrix animations | Upload and original-animation backup verified |
 | NOAA weather on the matrix | Optional experimental workflow; not required or installed by default |
 | Dedicated weather lights sourced from NOAA | Not implemented |
 | Legacy original WFD1 | Separate historical USB implementation; not validated on WFD2 |
@@ -106,9 +106,9 @@ For a fresh install, use `-ClockSyncMinutes 360` on the service installer.
 An interval of zero disables periodic time writes. Verify Windows has a
 correct time source with `w32tm /query /status`.
 
-## Imperial Vigil - original custom animation
+## Imperial Vigil — original custom animation
 
-A 51-frame 7x7 monochrome sequence with a power-armored helmet, trench
+A 51-frame 7×7 monochrome sequence with a power-armored helmet, trench
 sentinel gas mask, and skull; gradual scan wipes, brief lens pulses and
 blackouts. Original artwork inspired by grimdark science-fiction themes,
 not a copied game asset, logo, or official Warhammer product.
@@ -157,7 +157,7 @@ flashing is attempted.
 ```
 
 Use appropriate station identifiers for your area (KSEA and KBFI are
-examples). The matrix demo uses fixed 54�F/cloudy values and replaces the
+examples). The matrix demo uses fixed 54°F/cloudy values and replaces the
 matrix animation only after backing it up. If a backup already exists,
 preserve it; do not create an "original" backup of a previous demo.
 The optional task installer requires confirmation of the physical demo:

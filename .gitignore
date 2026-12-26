@@ -1,0 +1,22 @@
+# Rebuild locally; never redistribute the stock companion or captured firmware.
+*.exe
+*.dll
+*.pdb
+*.bin
+*.hex
+*.elf
+*.zip
+*.bak
+*.log
+*.tmp
+*.pcap
+*.pcapng
+Config.ini*
+wfd2-web-capture*/
+wfd2-original-grid*.json
+wfd2-matrix-backup*.json
+.local/
+work/
+outputs/
+bin/
+obj/
